@@ -16,6 +16,8 @@ Replace `sample.json` with a JSON file following the same structure. The app pri
 
 Use local wall-clock timestamps in yyyy-MM-dd HH:mm format. Intervals include the start and exclude the end. Adjacent shifts are allowed. Overlaps are rejected to prevent double counting. The report measures clock minutes without daylight-saving adjustments.
 
+The report includes daily and ISO-week totals. ISO weeks start on Monday, so the week-year can differ from the Gregorian year near January 1. Invalid dates and overlap errors identify the affected input shifts.
+
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
